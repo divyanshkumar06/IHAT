@@ -1,0 +1,5 @@
+CUDA Available: True
+CUDA Version: 12.4
+Starting load test (FP16)...
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]

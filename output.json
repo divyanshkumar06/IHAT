@@ -1,0 +1,21 @@
+{
+    "image_path": "test_referral.jpg",
+    "extracted_text": "Medical Referral\n\nPatient: John Doe\nDate: 2023-10-27\nReferred to: General Hospital\nReason: Persistent cough and fever.",
+    "entities": [
+        {
+            "text": "John Doe",
+            "label": "PER",
+            "confidence": 0.99
+        },
+        {
+            "text": "2023-10-27",
+            "label": "DATE",
+            "confidence": 0.98
+        },
+        {
+            "text": "General Hospital",
+            "label": "ORG",
+            "confidence": 0.95
+        }
+    ]
+}

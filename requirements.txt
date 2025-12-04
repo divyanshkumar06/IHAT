@@ -1,0 +1,10 @@
+torch
+torchvision
+transformers
+qwen-vl-utils
+pyspark
+spark-nlp
+pillow
+accelerate
+numpy
+streamlit
